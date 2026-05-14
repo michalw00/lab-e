@@ -1,0 +1,35 @@
+/* styl 3 wygenerowany na szybko w chatgpt */
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+
+  background: linear-gradient(
+          135deg,
+          #ff0000,
+          #ff7f00,
+          #ffff00,
+          #00ff00,
+          #00bfff,
+          #4b0082,
+          #8f00ff
+  );
+
+  background-size: 400% 400%;
+  animation: rainbowFlow 12s ease infinite;
+
+  color: white;
+}
+
+@keyframes rainbowFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

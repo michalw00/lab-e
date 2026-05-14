@@ -1,0 +1,67 @@
+body {
+  color: #e2e8f0;
+  font-family: monospace;
+  margin: 0;
+
+  background:
+    linear-gradient(rgba(15,23,42,0.9), rgba(15,23,42,0.95)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  footer {
+    margin: 20px;
+  }
+}
+
+section {
+  margin-bottom: 30px;
+  border-left: 5px solid #38bdf8;
+  padding-left: 15px;
+}
+
+h1, h2, h3 {
+  color: #38bdf8;
+}
+
+ul {
+  list-style: none;
+  padding-left: 20px;
+}
+
+li {
+  padding: 5px;
+  background: linear-gradient(to bottom, transparent 80%, #38bdf8 85%, #38bdf8 90%, transparent 87%);
+}
+
+p {
+  line-height: 1.5;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+body {
+  transition: background 0.5s, color 0.5s;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid #38bdf8;
+  color: #38bdf8;
+  font-size: 0.9rem;
+  margin-top: 30px;
+}
